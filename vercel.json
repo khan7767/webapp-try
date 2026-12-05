@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "outputDirectory": "public",
+  "functions": {
+    "api/index.js": {
+      "includeFiles": "{index.html,quotation.html,bill.html,particulars.html,client.js,styles.css,manifest.webmanifest,sw.js,app-icon-192.png,app-icon-512.png,.auth-secret.json}"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/api/index?__vpath=/$1"
+    }
+  ]
+}

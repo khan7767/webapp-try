@@ -1,0 +1,12 @@
+{
+  "name": "abdullah-khan-billing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Protected quotation, bill generator, and particulars web app",
+  "scripts": {
+    "start": "node local-server.js"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}

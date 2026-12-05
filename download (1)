@@ -1,0 +1,7 @@
+.vercel
+node_modules
+.auth-secret.json
+
+
+.vercel
+.env*

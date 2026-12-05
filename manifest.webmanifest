@@ -1,0 +1,17 @@
+{
+  "id": "/",
+  "name": "ABDULLAH KHAN — Electrical Billing Suite",
+  "short_name": "AK Billing",
+  "description": "Administrator portal for quotations, bills and particulars.",
+  "start_url": "/login",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070a12",
+  "theme_color": "#0f172a",
+  "icons": [
+    { "src": "/app-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
