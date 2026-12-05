@@ -397,7 +397,7 @@
     <section class="portal-wrap no-print" v-if="activeView === 'home'">
         <div class="hero-showcase">
             <div>
-                <div class="hero-pill">All-in-One Online &amp; Offline Workspace</div>
+                <div class="hero-pill">All-in-One Online Workspace</div>
                 <h1 class="hero-heading font-serif-display">{{ displayTitle }}</h1>
                 <p style="margin:0 0 10px;color:#cbd5e1;font-size:15px;line-height:1.55;max-width:520px">{{ biz.subtext }}</p>
                 <p style="margin:0 0 22px;color:#7c8aa5;font-size:12.5px">{{ biz.address }} · Mob: {{ biz.mobile }}</p>
